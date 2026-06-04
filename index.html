@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zen Gardener</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game">
+        <h1>Zen Gardener</h1>
+        <div class="score">Growth points: <span id="score">0</span></div>
+
+        <div class="plant-area" id="plantArea">
+            <div class="plant" id="plant">🌱</div>
+            <div class="pot">🪴</div>
+            <div class="click-hint">Click to water</div>
+        </div>
+
+        <div class="upgrades">
+            <button class="upgrade-btn" id="btnFertilizer">
+                <div class="label">
+                    <div class="name">🧪 Super Fertilizer</div>
+                    <div class="desc">Click power: +<span id="clickPower">1</span></div>
+                </div>
+                <div class="cost" id="fertCost">50 🌱</div>
+            </button>
+            <button class="upgrade-btn" id="btnAutowater">
+                <div class="label">
+                    <div class="name">💧 Auto Watering System</div>
+                    <div class="desc">Auto: +<span id="autoPerSec">0</span>/sec</div>
+                </div>
+                <div class="cost" id="autoCost">100 🌱</div>
+            </button>
+        </div>
+
+        <div class="stats">
+            <div>Click power: <span id="statClick">1</span> | Auto water: <span id="statAuto">0</span>/sec</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
